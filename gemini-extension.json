@@ -1,11 +1,17 @@
 {
   "name": "nitrosend",
-  "version": "0.1.0",
-  "description": "Draft email campaigns and flows, manage audiences, send tests and inspect results in Nitrosend.",
+  "version": "0.2.0",
+  "description": "Email marketing for AI agents: draft email campaigns and automation flows, manage audiences, send tests and inspect results in Nitrosend.",
   "mcpServers": {
     "nitrosend": {
       "httpUrl": "https://api.nitrosend.com/mcp",
-      "description": "OAuth connection to the selected Nitrosend account and brand"
+      "description": "OAuth connection to the selected Nitrosend account and brand",
+      "authProviderType": "dynamic_discovery",
+      "oauth": {
+        "enabled": true,
+        "scopes": ["mcp"]
+      }
     }
-  }
+  },
+  "contextFileName": "GEMINI.md"
 }
